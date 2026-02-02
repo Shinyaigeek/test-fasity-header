@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/Shinyaigeek/test-fasity-header#readme",
   "dependencies": {
-    "fastify": "^3.14.0"
+    "fastify": "^5.7.3"
   }
 }
